@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070620">
+<meta name="description" content="محاسبات کوانتومی — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
+<meta property="og:title" content="QUANTUM COMPUTING | SACE Roadmap">
+<meta property="og:description" content="این مسیر برای زمانی است که کامپیوتر کوانتومی نداری — و این محدودیت را به قاعده تبدیل می‌کند: همه‌چیز روی شبیه‌ساز محلی، رایگان و بدون حساب ابری. از جب">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-quantum/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-quantum/">
+<title>QUANTUM COMPUTING Roadmap | SACE</title>
+<style>
+:root{color-scheme:dark;--bg:#070620;--panel:#12102e;--panel2:#1a1740;--line:#2f2a63;--text:#f0eefc;--muted:#a9a5c9;--accent:#8b7cff;--radius:20px;--ink:#0a0820}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#1a1740 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#12102e 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#070620 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · محاسبات کوانتومی</span><b>sace-roadmap-quantum</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">⚛</span><span>QUANTUM<small>محاسبات کوانتومی</small></span></a>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-quantum">GitHub</a>
+</div></header>
+
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a></nav>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">SACE ROADMAP · محاسبات کوانتومی</p>
+<h1>کیوبیت را بفهم؛<br>بعد شبیه‌سازی کن.</h1>
+<p class="hero-copy">این مسیر برای زمانی است که کامپیوتر کوانتومی نداری — و این محدودیت را به قاعده تبدیل می‌کند: همه‌چیز روی شبیه‌ساز محلی، رایگان و بدون حساب ابری. از جبر خطی و کرهٔ بلاخ تا گیت، درهم‌تنیدگی، نویز واقعی، Grover و الگوریتم‌های واریاسیونی. معیار پایان هر مرحله یک نوت‌بوک قابل اجراست.</p>
+<div class="pills"><span class="pill">Qiskit Aer</span><span class="pill">Cirq</span><span class="pill">PennyLane</span><span class="pill">QuTiP</span><span class="pill">Quirk</span><span class="pill">شبیه‌ساز آفلاین</span></div>
+<div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
+</div></section>
+<section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «کوانتوم» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>ریاضی پایه و جبر خطی سبک</b><span>بردار، ماتریس و ضرب داخلی در حد یک ترم دانشگاهی؛ مرحلهٔ ۰ همین را تازه می‌کند.</span></li><li><b>پایتون در حد نوشتن تابع</b><span>حلقه، تابع و نصب بسته؛ اگر بلد نیستی اول Everyday AI مرحلهٔ F1 را ببین.</span></li><li><b>یک لپ‌تاپ معمولی</b><span>همهٔ تمرین‌ها روی شبیه‌ساز محلی اجرا می‌شوند؛ GPU لازم نیست.</span></li><li><b>هیچ دسترسی به کامپیوتر کوانتومی لازم نیست</b><span>قاعدهٔ این مسیر: فقط شبیه‌ساز. هیچ حساب ابری و هیچ هزینه‌ای لازم نیست.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی با ریاضی پایه</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">فقط شبیه‌ساز: Qiskit Aer / Cirq / PennyLane</span><span class="sace-tag">کاملاً رایگان و آفلاین‌پذیر</span></div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>نقشهٔ مرحله‌به‌مرحله</h2>
+<p class="lead">هر مرحله یک خروجی قابل نشان دادن دارد. سطح هر کارت نوشته شده تا بدانی از کجا وارد شوی؛ اگر جا ماندی، آزمون تشخیصی پایین صفحه دقیقاً می‌گوید کدام مفهوم را باید اول رفع کنی.</p>
+<div class="grid"><article class="card"><span class="num">00</span><h3>چرا کوانتوم؟ و زبان ریاضی آن</h3><p>قبل از هر گیت، باید بدانی مسئله چیست و چرا شبیه‌سازی کلاسیک در بعضی مسائل می‌شکند.</p><ul><li>محدودیت مقیاس‌پذیری شبیه‌سازی کلاسیک مولکول و مواد</li><li>مرور بردار، ماتریس، ضرب داخلی و عدد مختلط</li><li>قاعدهٔ مسیر: هیچ QPU و هیچ هزینه‌ای لازم نیست</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>کیوبیت، برهم‌نهی و کرهٔ بلاخ</h3><p>کیوبیت نه «بیت سریع‌تر» است نه جادو؛ یک بردار حالت با دامنه‌های احتمال است.</p><ul><li>حالت خالص، دامنه و نرم‌سازی</li><li>اندازه‌گیری و فروپاشی تابع موج</li><li>Quirk در مرورگر برای دیدن حالت بدون نصب</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>گیت‌ها و مدار با Qiskit</h3><p>از H و X تا CNOT؛ مدار را بساز، شبیه‌سازی کن و هیستوگرام بگیر.</p><ul><li>گیت‌های تک‌کیوبیتی و ماتریس واحدشان</li><li>گیت کنترل‌شده و شرطی‌سازی</li><li>Aer simulator و اجرای ۱۰۲۴ شات</li></ul><span class="lvl">مبتدی تا میانی</span></article><article class="card"><span class="num">03</span><h3>درهم‌تنیدگی و آزمون CHSH</h3><p>درهم‌تنیدگی را با یک آزمون قابل اندازه‌گیری ببین، نه با تعریف.</p><ul><li>حالت بل و غیرقابل‌تفکیک‌بودن</li><li>همبستگی و نامساوی CHSH</li><li>شبیه‌سازی نقض نامساوی در نویز صفر</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>نویز، ناهمدوسی و واقع‌گرایی</h3><p>شبیه‌ساز ایده‌آل دروغ می‌گوید؛ نویز را مدل کن تا نتیجه قابل اعتماد شود.</p><ul><li>T1، T2 و نرخ خطای گیت</li><li>ساخت noise model در Aer</li><li>مقایسهٔ ایده‌آل و نویزی روی همان مدار</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">05</span><h3>الگوریتم‌ها: Deutsch تا Grover</h3><p>جایی که برتری کوانتومی واقعاً معنا پیدا می‌کند.</p><ul><li>Deutsch-Jozsa و پرس‌وجوی تابع</li><li>Grover و شتاب مربعی جست‌وجو</li><li>QFT و شهود پشت Shor</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">06</span><h3>اطلاعات کوانتومی و تصحیح خطا</h3><p>بدون تصحیح خطا، هیچ الگوریتم واقعی روی سخت‌افزار اجرا نمی‌شود.</p><ul><li>no-cloning و حدهای اطلاعاتی</li><li>سندرم اندازه‌گیری و کد سطح</li><li>QuTiP برای سیستم‌های باز</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">07</span><h3>VQE، گرادیان و یادگیری کوانتومی</h3><p>پل کوانتوم به شیمی، مواد و یادگیری ماشین.</p><ul><li>ansatz، انرژی و بهینه‌سازی</li><li>پارامتر-shift rule و گرادیان</li><li>PennyLane و دموی QML</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: آزمایش بازتولیدپذیر</h3><p>یک مدار، تحلیل نویز و گزارشی که دیگری بتواند اجرا کند.</p><ul><li>انتخاب یک الگوریتم و پیاده‌سازی</li><li>مقایسهٔ ایده‌آل/نویزی با نمودار</li><li>نوت‌بوک + README با محیط قفل‌شده</li></ul><span class="lvl">پایانی</span></article></div>
+</div></section>
+
+<section class="section alt" id="projects"><div class="wrap">
+<h2>پروژه‌های عملی</h2>
+<p class="lead">مفهوم بدون ساخت، فراموش می‌شود. این‌ها حداقلِ قابل ارائه برای پورتفولیو هستند.</p>
+<div class="grid"><article class="card"><h3>شبیه‌ساز آفلاین شخصی</h3><p>Qiskit + Aer + QuTiP را در یک محیط محلی نصب کن و بدون اینترنت اجرا کن.</p></article><article class="card"><h3>آزمون CHSH</h3><p>مدار بل بساز و مقدار S را در نویزهای مختلف اندازه بگیر.</p></article><article class="card"><h3>Grover روی پایگاه‌دادهٔ کوچک</h3><p>جست‌وجو در ۱۶ حالت و مقایسه با جست‌وجوی خطی.</p></article><article class="card"><h3>VQE برای یک مولکول کوچک</h3><p>H2 با PennyLane و مقایسهٔ انرژی با مقدار مرجع.</p></article></div>
+</div></section>
+
+<section class="section" id="rules"><div class="wrap">
+<h2>قاعده‌های کار</h2>
+<p class="lead">این قاعده‌ها برای ایمنی، صداقت فنی و بازتولیدپذیری‌اند؛ نه برای سخت‌گیری بی‌دلیل.</p>
+<div class="tablewrap"><table><thead><tr><th>قاعده</th><th>چرا</th></tr></thead><tbody><tr><td>فقط شبیه‌ساز</td><td>این مسیر هیچ وابستگی به سخت‌افزار یا حساب ابری ندارد؛ نتیجه باید روی لپ‌تاپ هر دانشجو تکرار شود.</td></tr><tr><td>هر ادعا با مدار</td><td>بدون کد اجراشده و هیستوگرام، ادعای کوانتومی پذیرفته نیست.</td></tr><tr><td>نویز را پنهان نکن</td><td>نتیجهٔ ایده‌آل بدون تحلیل نویز، نتیجهٔ ناقص است.</td></tr><tr><td>مرز ادعا</td><td>هیچ ادعای «برتری» بدون مقایسهٔ منصفانه با الگوریتم کلاسیک نوشته نمی‌شود.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="section alt" id="sources"><div class="wrap">
+<h2>منابع آزاد</h2>
+<p class="lead">مرجع مطالعه، نه محتوای کپی‌شده. مجوز هر منبع را جدا رعایت کن.</p>
+<ul class="sources"><li><a href="https://quantum.cloud.ibm.com/learning" target="_blank" rel="noopener noreferrer">Qiskit Learning ↗</a></li><li><a href="https://algassert.com/quirk" target="_blank" rel="noopener noreferrer">Quirk (مرورگر) ↗</a></li><li><a href="https://quantumai.google/cirq" target="_blank" rel="noopener noreferrer">Cirq ↗</a></li><li><a href="https://pennylane.ai/qml/demonstrations" target="_blank" rel="noopener noreferrer">PennyLane Demos ↗</a></li><li><a href="https://qutip.org/qutip-tutorials/" target="_blank" rel="noopener noreferrer">QuTiP Tutorials ↗</a></li><li><a href="https://quantum.country/" target="_blank" rel="noopener noreferrer">Quantum Country ↗</a></li></ul>
+</div></section>
+
+<section class="sace-diag" id="sace-diag"></section><section class="sace-next" id="next-steps"><p class="sace-eyebrow">WHERE TO CONTINUE</p><h2>از اینجا کجا ادامه بدهی؟ — محبوب‌ترین شاخه‌ها</h2><p class="sace-sub">پایان این مسیر، شروع یک کار واقعی است. این شاخه‌ها پرکاربردترین ادامه‌های همین مسیرند — و در کارگاه‌های SACE به هم وصل می‌شوند.</p><div class="sace-links"><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-quantum/#projects"><b>شیمی و مواد با شبیه‌سازی</b><span>همین ابزارها برای شبیه‌سازی مولکول: VQE و شبیه‌سازهای Fermionic در PennyLane و Qiskit Nature.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-cybersecurity/"><b>رمزنگاری و امنیت پساکوانتومی</b><span>لایهٔ امنیتی: مهاجرت به الگوریتم‌های مقاوم کوانتومی در مسیر امنیت سایبری.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-roadmap-everyday-ai/"><b>یادگیری ماشین کوانتومی</b><span>ترکیب داده و مدار پارامتری؛ ادامهٔ طبیعی مرحلهٔ ۷ با دادهٔ واقعی.</span></a><a class="sace-link" href="https://shaiinarab.github.io/sace-hub/programs/"><b>کارگاه: شبیه‌ساز بدون اینترنت</b><span>راه‌اندازی Qiskit/Aer و QuTiP آفلاین روی لپ‌تاپ برای کلاس.</span></a></div></section></main>
+
+<footer><div class="wrap">
+<p><b>SACE · محاسبات کوانتومی</b> — بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر. وضعیت برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/programs/">همهٔ مسیرها</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://github.com/Shaiinarab/sace-roadmap-quantum">مخزن</a></p>
+</div></footer>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "00", "title": "چرا کوانتوم و زبان ریاضی آن", "qs": [{"q": "تفاوت بنیادی بیت کلاسیک و کیوبیت چیست؟", "opts": ["کیوبیت فقط سریع‌تر است", "کیوبیت می‌تواند در برهم‌نهی (superposition) باشد و دامنهٔ احتمال داشته باشد", "کیوبیت همیشه صفر است", "کیوبیت یک بیت کلاسیک گران‌تر است"], "a": 1, "concept": "برهم‌نهی و دامنهٔ احتمال"}, {"q": "بردار حالت یک سیستم دو کیوبیتی در چه فضایی زندگی می‌کند؟", "opts": ["چهار عدد حقیقی دلخواه", "فضای هیلبرت با ۴ دامنهٔ مختلط و نرم ۱", "یک بیت", "ماتریس ۴×۴"], "a": 1, "concept": "فضای حالت و نرم‌سازی"}]}, {"num": "01", "title": "کیوبیت، اندازه‌گیری و کرهٔ بلاخ", "qs": [{"q": "وقتی می‌گويیم اندازه‌گیری حالت را «فرو می‌پاشد» یعنی چه؟", "opts": ["کیوبیت خراب می‌شود", "پس از اندازه‌گیری حالت به یکی از حالت‌های پایه می‌رود و برهم‌نهی از بین می‌رود", "سرعت کم می‌شود", "نویز اضافه می‌شود"], "a": 1, "concept": "فروپاشی تابع موج"}, {"q": "کرهٔ بلاخ چه چیزی را نمایش می‌دهد؟", "opts": ["همهٔ حالت‌های ممکن یک کیوبیت خالص", "مدار الکتریکی", "تاریخچهٔ اجرا", "نویز دستگاه"], "a": 0, "concept": "نمایش هندسی حالت تک‌کیوبیتی"}]}, {"num": "02", "title": "گیت‌ها و مدار (با Qiskit Aer)", "qs": [{"q": "گیت H روی حالت |0⟩ چه می‌سازد؟", "opts": ["|1⟩", "( |0⟩ + |1⟩ )/√2 با احتمال ۵۰-۵۰", "|0⟩ بدون تغییر", "حالت درهم‌تنیدهٔ دو کیوبیت"], "a": 1, "concept": "گیت هادامارد و برهم‌نهی"}, {"q": "گیت CNOT با کیوبیت کنترلی چه می‌کند؟", "opts": ["هر دو را صفر می‌کند", "اگر کنترل ۱ باشد هدف را می‌چرخاند (X)", "فاز اضافه می‌کند", "اندازه‌گیری می‌کند"], "a": 1, "concept": "گیت کنترل‌شده و شرطی‌سازی"}]}, {"num": "03", "title": "درهم‌تنیدگی و آزمون CHSH", "qs": [{"q": "حالت بل (|00⟩+|11⟩)/√2 چه ویژگی‌ای دارد؟", "opts": ["دو کیوبیت مستقل‌اند", "نتیجه‌های دو کیوبیت کاملاً همبسته‌اند و حالت قابل تفکیک نیست", "فقط یک کیوبیت واقعی است", "همیشه |00⟩ است"], "a": 1, "concept": "درهم‌تنیدگی و غیرقابل‌تفکیک‌بودن"}, {"q": "نقض نامساوی CHSH چه چیزی را نشان می‌دهد؟", "opts": ["خرابی دستگاه", "همبستگی قوی‌تر از هر مدل متغیر پنهان محلی", "سرعت نور", "نویز حرارتی"], "a": 1, "concept": "آزمون تجربی درهم‌تنیدگی"}]}, {"num": "04", "title": "نویز، ناهمدوسی و شبیه‌سازی واقع‌گرایانه", "qs": [{"q": "در شبیه‌ساز Qiskit Aer چطور نویز دستگاه واقعی را مدل کنیم؟", "opts": ["نمی‌شود", "با noise model ساخته‌شده از نرخ خطای گیت و زمان‌های T1/T2", "با افزایش تعداد شات", "با اجرای مدار روی GPU"], "a": 1, "concept": "مدل نویز و پارامترهای T1/T2"}, {"q": "«ناهمدوسی» (decoherence) چرا مسئلهٔ اصلی سخت‌افزار کوانتومی است؟", "opts": ["چون برق مصرف می‌کند", "چون همدوسی حالت را با گذشت زمان از بین می‌برد و خطا می‌سازد", "چون حافظه می‌خواهد", "چون سرعت را زیاد می‌کند"], "a": 1, "concept": "ناهمدوسی به‌عنوان منبع خطا"}]}, {"num": "05", "title": "الگوریتم‌ها: از Deutsch تا Grover", "qs": [{"q": "الگوریتم Grover برای چه مسئله‌ای است؟", "opts": ["تجزیهٔ اعداد", "جست‌وجوی بی‌ساختار با شتاب مربعی", "ضرب ماتریس", "شبیه‌سازی شیمی"], "a": 1, "concept": "جست‌وجوی کوانتومی و شتاب √N"}, {"q": "در Deutsch-Jozsa چه چیزی با یک پرس‌وجو تشخیص داده می‌شود؟", "opts": ["ثابت یا متوازن بودن تابع", "مقدار خروجی تابع", "نویز مدار", "تعداد کیوبیت‌ها"], "a": 0, "concept": "برتری کوانتومی در پرس‌وجوی تابع"}]}, {"num": "06", "title": "اطلاعات کوانتومی، تصحیح خطا و QuTiP", "qs": [{"q": "چرا نمی‌توان یک کیوبیت را ساده کپی کرد (no-cloning)؟", "opts": ["چون گران است", "چون کپی‌کردن دلخواه حالت نامعلوم با اصول مکانیک کوانتومی سازگار نیست", "چون اندازه‌گیری ممنوع است", "چون فقط روی سخت‌افزار IBM ممکن است"], "a": 1, "concept": "قضیهٔ عدم‌کپی"}, {"q": "کد تصحیح خطای سطح (surface code) در یک جمله چه می‌کند؟", "opts": ["کیوبیت‌ها را سریع‌تر می‌کند", "با اندازه‌گیری‌های همسایگی، خطا را تشخیص و اصلاح می‌کند بدون خواندن خود داده", "داده را رمز می‌کند", "نویز را حذف فیزیکی می‌کند"], "a": 1, "concept": "تصحیح خطا با سندرم اندازه‌گیری"}]}, {"num": "07", "title": "الگوریتم‌های واریاسیونی و یادگیری کوانتومی (PennyLane)", "qs": [{"q": "در الگوریتم VQE چه چیزی بهینه می‌شود؟", "opts": ["تعداد گیت‌ها", "امید ریاضی انرژی با پارامترهای مدار (ansatz)", "دما", "ولتاژ"], "a": 1, "concept": "VQE و بهینه‌سازی پارامتری"}, {"q": "پارامتر-shift rule به چه کار می‌آید؟", "opts": ["محاسبهٔ گرادیان دقیق مدار پارامتری", "کاهش نویز", "افزایش تعداد شات", "ساخت حالت بل"], "a": 0, "concept": "گرادیان در مدارهای پارامتری"}]}, {"num": "CAP", "title": "پروژهٔ پایانی: یک آزمایش کوانتومی بازتولیدپذیر", "qs": [{"q": "معیار پذیرش پروژهٔ پایانی این مسیر چیست؟", "opts": ["اجرای یک مدار روی سخت‌افزار واقعی", "مدار + شبیه‌سازی + تحلیل نویز + گزارش بازتولیدپذیر که کسی دیگر بتواند اجرا کند", "فقط عکس خروجی", "نصب Qiskit"], "a": 1, "concept": "بازتولیدپذیری آزمایش شبیه‌سازی‌شده"}]}], "nextLinks": [{"t": "شیمی و مواد با شبیه‌سازی", "href": "https://shaiinarab.github.io/sace-roadmap-quantum/#projects", "d": "همین ابزارها برای شبیه‌سازی مولکول: VQE و شبیه‌سازهای Fermionic در PennyLane و Qiskit Nature."}, {"t": "رمزنگاری و امنیت پساکوانتومی", "href": "https://shaiinarab.github.io/sace-roadmap-cybersecurity/", "d": "لایهٔ امنیتی: مهاجرت به الگوریتم‌های مقاوم کوانتومی در مسیر امنیت سایبری."}, {"t": "یادگیری ماشین کوانتومی", "href": "https://shaiinarab.github.io/sace-roadmap-everyday-ai/", "d": "ترکیب داده و مدار پارامتری؛ ادامهٔ طبیعی مرحلهٔ ۷ با دادهٔ واقعی."}, {"t": "کارگاه: شبیه‌ساز بدون اینترنت", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "راه‌اندازی Qiskit/Aer و QuTiP آفلاین روی لپ‌تاپ برای کلاس."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
